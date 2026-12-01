@@ -1,0 +1,1017 @@
+{
+  "sourcePage": "https://nuviobadges.com/index.html#packs",
+  "capturedAt": "2026-12-01T20:14:48.8178577Z",
+  "count": 101,
+  "packs": [
+    {
+      "index": 1,
+      "name": "Xperience Prism",
+      "author": "Xperience",
+      "advertisedBadgeCount": 41,
+      "sourceUrl": "https://xperience-app.com/badges/7e2dd228-b40c-411a-8e7f-6706ff778f25.json",
+      "file": "refrences/xperience-prism.json",
+      "bytes": 13805,
+      "sha256": "f733a07612d113d923c5a44356c538f2698745ec701c6508029ded466d2f8445"
+    },
+    {
+      "index": 2,
+      "name": "Xperience Aurora",
+      "author": "Xperience",
+      "advertisedBadgeCount": 41,
+      "sourceUrl": "https://xperience-app.com/badges/4e78abe1-5d0f-4486-b93e-d62cc0b3513c.json",
+      "file": "refrences/xperience-aurora.json",
+      "bytes": 13846,
+      "sha256": "e2f5af33092d73a163966b8dbc1e64e8f1944f24315d9ba63bb0a896a1d8c54d"
+    },
+    {
+      "index": 3,
+      "name": "Xperience Pulse",
+      "author": "Xperience",
+      "advertisedBadgeCount": 41,
+      "sourceUrl": "https://xperience-app.com/badges/0e074cdb-6827-48e5-b77e-8b464aa7ebd2.json",
+      "file": "refrences/xperience-pulse.json",
+      "bytes": 13805,
+      "sha256": "ad2b45c4b18736d024d89ffa8b5df5b0a96e9b695d2303a505f9447abb723de0"
+    },
+    {
+      "index": 4,
+      "name": "Xperience Spectrum",
+      "author": "Xperience",
+      "advertisedBadgeCount": 41,
+      "sourceUrl": "https://xperience-app.com/badges/68feae75-7172-4203-91de-5808453c4a5f.json",
+      "file": "refrences/xperience-spectrum.json",
+      "bytes": 13704,
+      "sha256": "2992db4aad3508e6b6765ebb3c2137f7b4409c5e55690d1b8d8ce83ca2ba3b60"
+    },
+    {
+      "index": 5,
+      "name": "Xperience Onyx",
+      "author": "Xperience",
+      "advertisedBadgeCount": 41,
+      "sourceUrl": "https://xperience-app.com/badges/b022fc91-e821-454d-84a2-8892d935e72a.json",
+      "file": "refrences/xperience-onyx.json",
+      "bytes": 13704,
+      "sha256": "a38117d81e0b6dc0e5fe060fa9ef750010202af8f44d51f804b416bc37e6531b"
+    },
+    {
+      "index": 6,
+      "name": "Xperience Wire",
+      "author": "Xperience",
+      "advertisedBadgeCount": 41,
+      "sourceUrl": "https://xperience-app.com/badges/49bdc705-d5f2-4034-8210-08dcbc3158f4.json",
+      "file": "refrences/xperience-wire.json",
+      "bytes": 13868,
+      "sha256": "2bdfc4b0188cfc90f2f8079e9f200e0c2f5acd58ff6542986786fd99e565f042"
+    },
+    {
+      "index": 7,
+      "name": "Xperience Ghost",
+      "author": "Xperience",
+      "advertisedBadgeCount": 41,
+      "sourceUrl": "https://xperience-app.com/badges/8f506d1f-bad1-472e-8229-f1d43bc7cb74.json",
+      "file": "refrences/xperience-ghost.json",
+      "bytes": 13786,
+      "sha256": "cc462e582dbb688495072e5486e51b2345c438f19756f16c63995edbe294881c"
+    },
+    {
+      "index": 8,
+      "name": "Xperience Tinted",
+      "author": "voidxo",
+      "advertisedBadgeCount": 39,
+      "sourceUrl": "https://xperience-app.com/badges/02f034f7-c32a-4c7c-8dc8-8be387df231b.json",
+      "file": "refrences/xperience-tinted.json",
+      "bytes": 13358,
+      "sha256": "43840beb13fa71be590e3b523e6ac691ce5b081d00738aa9d3ec2d3f9ca5a5ab"
+    },
+    {
+      "index": 9,
+      "name": "FR Glass",
+      "author": "farizmohd70",
+      "advertisedBadgeCount": 219,
+      "sourceUrl": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/badges.json",
+      "file": "refrences/fr-glass.json",
+      "bytes": 182768,
+      "sha256": "fec75dffb65315d9c80e00e6f23a5f578d4929ff7415aac4b3aaf4838f135029"
+    },
+    {
+      "index": 10,
+      "name": "FR Neon",
+      "author": "farizmohd70",
+      "advertisedBadgeCount": 219,
+      "sourceUrl": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/badges-neon.json",
+      "file": "refrences/fr-neon.json",
+      "bytes": 184068,
+      "sha256": "ae573d23a9837a3efeb825e44e169210577ee31ee1b3cfece126392e4b14a436"
+    },
+    {
+      "index": 11,
+      "name": "Kit Cinema",
+      "author": "jyotiprakash101",
+      "advertisedBadgeCount": 261,
+      "sourceUrl": "https://raw.githubusercontent.com/jyotiprakash101/nuvio-badge-kit/main/cinema.json",
+      "file": "refrences/kit-cinema.json",
+      "bytes": 112660,
+      "sha256": "d3774ae30c30a34d1277e03649b57a3b0e07ba07cb736a77930bf57ec4daf315"
+    },
+    {
+      "index": 12,
+      "name": "FR Solid",
+      "author": "farizmohd70",
+      "advertisedBadgeCount": 219,
+      "sourceUrl": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/badges-solid.json",
+      "file": "refrences/fr-solid.json",
+      "bytes": 184328,
+      "sha256": "b50e9dbac754188e3b0923a74688898670928898cdad18a6e0d45391e5a0b578"
+    },
+    {
+      "index": 13,
+      "name": "Colored",
+      "author": "nobnobz",
+      "advertisedBadgeCount": 43,
+      "sourceUrl": "https://raw.githubusercontent.com/nobnobz/Omni-Template-Bot-Bid-Raiser/refs/heads/main/Other/fusion-tags-ume-colored.json",
+      "file": "refrences/colored.json",
+      "bytes": 217774,
+      "sha256": "34c5aa57b7779b761c18d8ba2f63445266115ebd86b54d930c4fd316321bca4c"
+    },
+    {
+      "index": 14,
+      "name": "Kit Dot",
+      "author": "jyotiprakash101",
+      "advertisedBadgeCount": 261,
+      "sourceUrl": "https://raw.githubusercontent.com/jyotiprakash101/nuvio-badge-kit/main/dot.json",
+      "file": "refrences/kit-dot.json",
+      "bytes": 111877,
+      "sha256": "c08e8ff086a2d78607c457176184ad035fd8f412f8c831a6bbd56171c217ff3a"
+    },
+    {
+      "index": 15,
+      "name": "FR Light",
+      "author": "farizmohd70",
+      "advertisedBadgeCount": 219,
+      "sourceUrl": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/badges-light.json",
+      "file": "refrences/fr-light.json",
+      "bytes": 184328,
+      "sha256": "910dce0ca50c28eba7bad95d56e736798306d35d405e3bba9712e2626d22427f"
+    },
+    {
+      "index": 16,
+      "name": "FR Icon Dark",
+      "author": "farizmohd70",
+      "advertisedBadgeCount": 219,
+      "sourceUrl": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/badges-icon-dark.json",
+      "file": "refrences/fr-icon-dark.json",
+      "bytes": 185368,
+      "sha256": "76a64ee5a13f0a0ba267cd141724cae9a1242d3fe73813ddb4237757c1466ea4"
+    },
+    {
+      "index": 17,
+      "name": "Kit Enamel",
+      "author": "jyotiprakash101",
+      "advertisedBadgeCount": 261,
+      "sourceUrl": "https://raw.githubusercontent.com/jyotiprakash101/nuvio-badge-kit/main/enamel.json",
+      "file": "refrences/kit-enamel.json",
+      "bytes": 112660,
+      "sha256": "ce35ec0efe1ca1fe29e8fb0d0e52841df6f700e8307b4a529909cbf5493b5ecb"
+    },
+    {
+      "index": 18,
+      "name": "Minimalistic",
+      "author": "nobnobz",
+      "advertisedBadgeCount": 43,
+      "sourceUrl": "https://raw.githubusercontent.com/nobnobz/Omni-Template-Bot-Bid-Raiser/refs/heads/main/Other/fusion-tags-ume-minimalistic.json",
+      "file": "refrences/minimalistic.json",
+      "bytes": 218338,
+      "sha256": "9d5359859d580ede12853032e8267874d2ee8989e38ee881a8b467234a0fba05"
+    },
+    {
+      "index": 19,
+      "name": "FR Split",
+      "author": "farizmohd70",
+      "advertisedBadgeCount": 219,
+      "sourceUrl": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/badges-split.json",
+      "file": "refrences/fr-split.json",
+      "bytes": 184328,
+      "sha256": "8dc43e008e7954e2720e64b2c99f067790fc9be5622d1fd86fc1020d5bc4a11b"
+    },
+    {
+      "index": 20,
+      "name": "Kit Glitch",
+      "author": "jyotiprakash101",
+      "advertisedBadgeCount": 261,
+      "sourceUrl": "https://raw.githubusercontent.com/jyotiprakash101/nuvio-badge-kit/main/glitch.json",
+      "file": "refrences/kit-glitch.json",
+      "bytes": 112660,
+      "sha256": "658074f40af4d6069ba4e6e2742ed48d39b1f4880bc28ef6ffc94ce71515792c"
+    },
+    {
+      "index": 21,
+      "name": "FR Frost",
+      "author": "farizmohd70",
+      "advertisedBadgeCount": 219,
+      "sourceUrl": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/badges-frost.json",
+      "file": "refrences/fr-frost.json",
+      "bytes": 184328,
+      "sha256": "f6bc9832daec76c00fa380fb65f6fd96836521caad082b466ec4cd3137a2418e"
+    },
+    {
+      "index": 22,
+      "name": "Kit Glyph",
+      "author": "jyotiprakash101",
+      "advertisedBadgeCount": 261,
+      "sourceUrl": "https://raw.githubusercontent.com/jyotiprakash101/nuvio-badge-kit/main/glyph.json",
+      "file": "refrences/kit-glyph.json",
+      "bytes": 112399,
+      "sha256": "3fc828694c230c04c6d35bc94dc92ba030ebab87cc204e08870277f1addfa0e3"
+    },
+    {
+      "index": 23,
+      "name": "FR Neon Icon",
+      "author": "farizmohd70",
+      "advertisedBadgeCount": 219,
+      "sourceUrl": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/badges-neon-icon.json",
+      "file": "refrences/fr-neon-icon.json",
+      "bytes": 185368,
+      "sha256": "3cf227ec12728967032f280da50b962998674f93ddff460fcc6880eefd59cc8c"
+    },
+    {
+      "index": 24,
+      "name": "FR Minimal",
+      "author": "farizmohd70",
+      "advertisedBadgeCount": 219,
+      "sourceUrl": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/badges-minimal.json",
+      "file": "refrences/fr-minimal.json",
+      "bytes": 184848,
+      "sha256": "e8a010184bb76ad3e41552dac824c57682f86c86af9e79030c883ee01d95e091"
+    },
+    {
+      "index": 25,
+      "name": "Kit Keycap",
+      "author": "jyotiprakash101",
+      "advertisedBadgeCount": 261,
+      "sourceUrl": "https://raw.githubusercontent.com/jyotiprakash101/nuvio-badge-kit/main/keycap.json",
+      "file": "refrences/kit-keycap.json",
+      "bytes": 112660,
+      "sha256": "61855b7764ca67aba2edff96ed004f28463bf0b4a15b3d83edaa2e48cdcf2dc1"
+    },
+    {
+      "index": 26,
+      "name": "FR Icon Light",
+      "author": "farizmohd70",
+      "advertisedBadgeCount": 219,
+      "sourceUrl": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/badges-icon-light.json",
+      "file": "refrences/fr-icon-light.json",
+      "bytes": 185628,
+      "sha256": "5c53a14f3b25e5baaf72fd16ab0fd8b5fc05a78efbf9156670353bec169606e4"
+    },
+    {
+      "index": 27,
+      "name": "Kit Line",
+      "author": "jyotiprakash101",
+      "advertisedBadgeCount": 261,
+      "sourceUrl": "https://raw.githubusercontent.com/jyotiprakash101/nuvio-badge-kit/main/line.json",
+      "file": "refrences/kit-line.json",
+      "bytes": 112138,
+      "sha256": "3d1d2173d52636cf4e9cd857079320d058dc17d5355b6f9afdf552c8a42123d3"
+    },
+    {
+      "index": 28,
+      "name": "Elite Badges",
+      "author": "leonevz",
+      "advertisedBadgeCount": 31,
+      "sourceUrl": "https://raw.githubusercontent.com/leonevz/Elite-Badges/main/badges.json",
+      "file": "refrences/elite-badges.json",
+      "bytes": 14863,
+      "sha256": "030eb2e319e18c0a20c01e76d60ca2d7a34fc2d94ec0fa2569d2ee5c5c644a0d"
+    },
+    {
+      "index": 29,
+      "name": "FR Black & White",
+      "author": "farizmohd70",
+      "advertisedBadgeCount": 219,
+      "sourceUrl": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/badges-black-white.json",
+      "file": "refrences/fr-black-white.json",
+      "bytes": 185888,
+      "sha256": "29c136e3c590bd04de3b4ee06ad868f7a254a138496250a0d2a4ea9b444d8421"
+    },
+    {
+      "index": 30,
+      "name": "Kit Liquid",
+      "author": "jyotiprakash101",
+      "advertisedBadgeCount": 261,
+      "sourceUrl": "https://raw.githubusercontent.com/jyotiprakash101/nuvio-badge-kit/main/liquid.json",
+      "file": "refrences/kit-liquid.json",
+      "bytes": 112660,
+      "sha256": "81bf5fae0ab67aeaf044fdec9f27dc9d4ec9d53850310672845bec9fc120e71f"
+    },
+    {
+      "index": 31,
+      "name": "FR White & Black",
+      "author": "farizmohd70",
+      "advertisedBadgeCount": 219,
+      "sourceUrl": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/badges-white-black.json",
+      "file": "refrences/fr-white-black.json",
+      "bytes": 185888,
+      "sha256": "2f7c1222c2d2bae0a6fb009716567546a858b41c809f2b1da6f822b7752bb56f"
+    },
+    {
+      "index": 32,
+      "name": "FR Text White",
+      "author": "farizmohd70",
+      "advertisedBadgeCount": 219,
+      "sourceUrl": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/badges-text-white.json",
+      "file": "refrences/fr-text-white.json",
+      "bytes": 185628,
+      "sha256": "1c501f57aa620b2cf1124a3aa58da552807937acca0200ca040a11f938cd6734"
+    },
+    {
+      "index": 33,
+      "name": "Kit Neon",
+      "author": "jyotiprakash101",
+      "advertisedBadgeCount": 261,
+      "sourceUrl": "https://raw.githubusercontent.com/jyotiprakash101/nuvio-badge-kit/main/neon.json",
+      "file": "refrences/kit-neon.json",
+      "bytes": 112138,
+      "sha256": "5a0c892278034147189937de1dda28a6daba2badd5cdda00a13531534174123c"
+    },
+    {
+      "index": 34,
+      "name": "FR Text Black",
+      "author": "farizmohd70",
+      "advertisedBadgeCount": 219,
+      "sourceUrl": "https://raw.githubusercontent.com/farizmohd70/FR-Badges/main/badges-text-black.json",
+      "file": "refrences/fr-text-black.json",
+      "bytes": 185628,
+      "sha256": "6debb7a11ad5ec639b28d98632a2d1e8d46dfe6a2d3e4320c041831b866b7c0b"
+    },
+    {
+      "index": 35,
+      "name": "Kit Obsidian",
+      "author": "jyotiprakash101",
+      "advertisedBadgeCount": 261,
+      "sourceUrl": "https://raw.githubusercontent.com/jyotiprakash101/nuvio-badge-kit/main/obsidian.json",
+      "file": "refrences/kit-obsidian.json",
+      "bytes": 113182,
+      "sha256": "c76ac905bf920abbf76ba7950138cd0fe14eca97c6f4371ccd0761430001533e"
+    },
+    {
+      "index": 36,
+      "name": "Kit Pixel",
+      "author": "jyotiprakash101",
+      "advertisedBadgeCount": 261,
+      "sourceUrl": "https://raw.githubusercontent.com/jyotiprakash101/nuvio-badge-kit/main/pixel.json",
+      "file": "refrences/kit-pixel.json",
+      "bytes": 112399,
+      "sha256": "5b335cdbe12430803387f354e51930b898127ee409d8c79d6e082b6f2bda14a8"
+    },
+    {
+      "index": 37,
+      "name": "Kit Prism",
+      "author": "jyotiprakash101",
+      "advertisedBadgeCount": 261,
+      "sourceUrl": "https://raw.githubusercontent.com/jyotiprakash101/nuvio-badge-kit/main/prism.json",
+      "file": "refrences/kit-prism.json",
+      "bytes": 112399,
+      "sha256": "4973a29ac31e0160414f1b729db8064c617e5a7da6bd5a8cb151e42499895c0d"
+    },
+    {
+      "index": 38,
+      "name": "Kit VHS",
+      "author": "jyotiprakash101",
+      "advertisedBadgeCount": 261,
+      "sourceUrl": "https://raw.githubusercontent.com/jyotiprakash101/nuvio-badge-kit/main/vhs.json",
+      "file": "refrences/kit-vhs.json",
+      "bytes": 111877,
+      "sha256": "847cee3345720a3d7880483c5e34a02c999fa3f8b368cb4725cd84eec8d42d9b"
+    },
+    {
+      "index": 39,
+      "name": "Sterzeck Colorful & Concise",
+      "author": "danielsdian",
+      "advertisedBadgeCount": 100,
+      "sourceUrl": "https://raw.githubusercontent.com/danielsdian/ColorfulAndConcise/main/Sterzeck_badge.json",
+      "file": "refrences/sterzeck-colorful-concise.json",
+      "bytes": 96155,
+      "sha256": "32e5097b66af5699c9bbe2abf2d4f3fcb497e0d6cc07e3894ca4debad20cd67c"
+    },
+    {
+      "index": 40,
+      "name": "NardBadges",
+      "author": "vowl313",
+      "advertisedBadgeCount": 106,
+      "sourceUrl": "https://raw.githubusercontent.com/vowl313/NardBadges/refs/heads/main/NardBadges.json",
+      "file": "refrences/nardbadges.json",
+      "bytes": 224373,
+      "sha256": "2f435d7af7082e19549f3bab562f23be436dcc6a8826cfef12fd2a2f1fdc9e1b"
+    },
+    {
+      "index": 41,
+      "name": "9mousaa's Colored BGB Combo",
+      "author": "9mousaa",
+      "advertisedBadgeCount": 46,
+      "sourceUrl": "https://raw.githubusercontent.com/9mousaa/BetterFormatter/main/presets/colored-bgb-combo-nodv.json",
+      "file": "refrences/9mousaas-colored-bgb-combo.json",
+      "bytes": 20857,
+      "sha256": "a41a46ee20db110e62014db479d6b574bd9688b0cf2d9f2686bea762a24e98fe"
+    },
+    {
+      "index": 42,
+      "name": "NardBadges Slim",
+      "author": "vowl313",
+      "advertisedBadgeCount": 89,
+      "sourceUrl": "https://raw.githubusercontent.com/vowl313/NardBadges/refs/heads/main/NardBadges_Slim.json",
+      "file": "refrences/nardbadges-slim.json",
+      "bytes": 59109,
+      "sha256": "84633a1e555018733e90086ee67983da829c6bfb6da71ccc2b9e630f6fcb64a4"
+    },
+    {
+      "index": 43,
+      "name": "9mousaa's Mono BGB Combo",
+      "author": "9mousaa",
+      "advertisedBadgeCount": 46,
+      "sourceUrl": "https://raw.githubusercontent.com/9mousaa/BetterFormatter/main/presets/mono-bgb-combo-nodv.json",
+      "file": "refrences/9mousaas-mono-bgb-combo.json",
+      "bytes": 20836,
+      "sha256": "b1fd57b245cbc3fcd0c30ff9f9ba6ec52812eab038ff4145d3c74a348246ca09"
+    },
+    {
+      "index": 44,
+      "name": "9mousaa's Colored BGB Combo (Always)",
+      "author": "9mousaa",
+      "advertisedBadgeCount": 46,
+      "sourceUrl": "https://raw.githubusercontent.com/9mousaa/BetterFormatter/main/presets/colored-bgb-combo-always.json",
+      "file": "refrences/9mousaas-colored-bgb-combo-always.json",
+      "bytes": 20725,
+      "sha256": "b3f4db55123305acfc6fb5ac87a5616dd8504c0426eb634850a8af94d2c6f989"
+    },
+    {
+      "index": 45,
+      "name": "9mousaa's Mono BGB Combo (Always)",
+      "author": "9mousaa",
+      "advertisedBadgeCount": 46,
+      "sourceUrl": "https://raw.githubusercontent.com/9mousaa/BetterFormatter/main/presets/mono-bgb-combo-always.json",
+      "file": "refrences/9mousaas-mono-bgb-combo-always.json",
+      "bytes": 20704,
+      "sha256": "9e1172e596604a4407bca42ce405eeebf06053eac5a3a5fa707fe57802ef7562"
+    },
+    {
+      "index": 46,
+      "name": "Minimalist White",
+      "author": "sweatycab",
+      "advertisedBadgeCount": 39,
+      "sourceUrl": "https://raw.githubusercontent.com/sweatycab/nuvio-minimalist-badges/main/badges-white.json",
+      "file": "refrences/minimalist-white.json",
+      "bytes": 19155,
+      "sha256": "f59ef03fe12d187fc867096dfd5271a3de5779ef92e06b5413b03a9964a9b2d0"
+    },
+    {
+      "index": 47,
+      "name": "Minimalist Mixed",
+      "author": "sweatycab",
+      "advertisedBadgeCount": 39,
+      "sourceUrl": "https://raw.githubusercontent.com/sweatycab/nuvio-minimalist-badges/main/badges-mixed.json",
+      "file": "refrences/minimalist-mixed.json",
+      "bytes": 19125,
+      "sha256": "d3a68987110ecee8f991a45dc91f1c1d651777c0d97a10bb031eb2c6031d5431"
+    },
+    {
+      "index": 48,
+      "name": "Minimalist White (No Codecs)",
+      "author": "sweatycab",
+      "advertisedBadgeCount": 35,
+      "sourceUrl": "https://raw.githubusercontent.com/sweatycab/nuvio-minimalist-badges/main/badges-white-no-codecs.json",
+      "file": "refrences/minimalist-white-no-codecs.json",
+      "bytes": 17371,
+      "sha256": "38320ae1b2e3db1d4a397e16453ec21526992ee49888b11cf60396289f197408"
+    },
+    {
+      "index": 49,
+      "name": "Haz's Golden and Animated Badges",
+      "author": "Haz",
+      "advertisedBadgeCount": 64,
+      "sourceUrl": "https://raw.githubusercontent.com/djgenesis/badges/refs/heads/main/gold_badges_complete.json",
+      "file": "refrences/hazs-golden-and-animated-badges.json",
+      "bytes": 29261,
+      "sha256": "556f3b3987b1fcab87b03d179a65a6635a18a5e967406ef10bc92d5be2c1e84a"
+    },
+    {
+      "index": 50,
+      "name": "Minimalist Mixed (No Codecs)",
+      "author": "sweatycab",
+      "advertisedBadgeCount": 35,
+      "sourceUrl": "https://raw.githubusercontent.com/sweatycab/nuvio-minimalist-badges/main/badges-mixed-no-codecs.json",
+      "file": "refrences/minimalist-mixed-no-codecs.json",
+      "bytes": 17345,
+      "sha256": "f8c942246342b34a0c7657222e829ad41c1ef971f082e0ba5ad82563b83c324a"
+    },
+    {
+      "index": 51,
+      "name": "dustincos Badges",
+      "author": "dustincos",
+      "advertisedBadgeCount": 53,
+      "sourceUrl": "https://raw.githubusercontent.com/dustincos/nuvio-badges/main/badges.json",
+      "file": "refrences/dustincos-badges.json",
+      "bytes": 24080,
+      "sha256": "82b289897103a63d695826eab85efaaa23a7cce5e3c5aa862b232496c32033cd"
+    },
+    {
+      "index": 52,
+      "name": "Master Audiophile VFD",
+      "author": "jayedanik",
+      "advertisedBadgeCount": 396,
+      "sourceUrl": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/audiophile-vfd.json",
+      "file": "refrences/master-audiophile-vfd.json",
+      "bytes": 188187,
+      "sha256": "6f818d439779e97c5375d0e50437db46caaee95ac6a3fbb98e67d9d428d27b62"
+    },
+    {
+      "index": 53,
+      "name": "Weebzone Classic",
+      "author": "weebzone",
+      "advertisedBadgeCount": 100,
+      "sourceUrl": "https://raw.githubusercontent.com/weebzone/nuvio-badges/main/packs/classic.json",
+      "file": "refrences/weebzone-classic.json",
+      "bytes": 98735,
+      "sha256": "06d54ee1cd389ceb571ff42c8d492eda25068daf3567befa17e7e24a62ab33d2"
+    },
+    {
+      "index": 54,
+      "name": "Bordered Coloured Regex Badges",
+      "author": "Highlander-exe",
+      "advertisedBadgeCount": 58,
+      "sourceUrl": "https://raw.githubusercontent.com/Highlander-exe/Bordered-Coloured-Regex-Badges.json/main/Bordered%20Coloured%20Regex%20Badges.json",
+      "file": "refrences/bordered-coloured-regex-badges.json",
+      "bytes": 133322,
+      "sha256": "474aea3ecca46cb302923650587a95b1b99f9ea8450bbe7ed1a5b7db52c19c78"
+    },
+    {
+      "index": 55,
+      "name": "blry12 Badges",
+      "author": "blry12",
+      "advertisedBadgeCount": 39,
+      "sourceUrl": "https://raw.githubusercontent.com/blry12/Badges/main/badges.json",
+      "file": "refrences/blry12-badges.json",
+      "bytes": 17602,
+      "sha256": "848ebd934edfc08613904d7c211e628f98014523baf82aa47aabfcc929c059aa"
+    },
+    {
+      "index": 56,
+      "name": "IaemTary Minimal",
+      "author": "IaemTary",
+      "advertisedBadgeCount": 37,
+      "sourceUrl": "https://raw.githubusercontent.com/IaemTary/nuvio-badges/main/badges.json",
+      "file": "refrences/iaemtary-minimal.json",
+      "bytes": 16003,
+      "sha256": "d870e42e77df3b4c441c625f2a3e22e52eac5e8f6ae519a5a0ab28fa018f536d"
+    },
+    {
+      "index": 57,
+      "name": "Filled Coloured Regex Badges",
+      "author": "Highlander-exe",
+      "advertisedBadgeCount": 35,
+      "sourceUrl": "https://raw.githubusercontent.com/Highlander-exe/Filled-Coloured-Regex-Badges.json/main/Filled%20Coloured%20Regex%20Badges.json",
+      "file": "refrences/filled-coloured-regex-badges.json",
+      "bytes": 124355,
+      "sha256": "fd47d38a5655975df67f322dc3ce015e9c66b99dc5359692b821d93a1f83a694"
+    },
+    {
+      "index": 58,
+      "name": "Gold Badges",
+      "author": "k45sle",
+      "advertisedBadgeCount": 28,
+      "sourceUrl": "https://raw.githubusercontent.com/k45sle/NUVIO_BADGES/refs/heads/main/GOLD-NONAMES.json",
+      "file": "refrences/gold-badges.json",
+      "bytes": 13205,
+      "sha256": "1bdc4cb6b130b5a85634f5fbcdcf8dd25fbb6004ed860b6f61ca6d6b3c1b488d"
+    },
+    {
+      "index": 59,
+      "name": "Nuvio Animated Badges",
+      "author": "thuancoihg",
+      "advertisedBadgeCount": 23,
+      "sourceUrl": "https://raw.githubusercontent.com/thuancoihg/nuvio-animated-badges/main/NuvioAnimatedBadges.json",
+      "file": "refrences/nuvio-animated-badges.json",
+      "bytes": 11535,
+      "sha256": "fd57e3c3bf5f399a23697321a419d512abda297e6544b7a584b7c84c28a17b6c"
+    },
+    {
+      "index": 60,
+      "name": "Master Cinema Ticket",
+      "author": "jayedanik",
+      "advertisedBadgeCount": 396,
+      "sourceUrl": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/cinema-ticket.json",
+      "file": "refrences/master-cinema-ticket.json",
+      "bytes": 187791,
+      "sha256": "6bc40a535c2cf4462ff565a506259103aa9cb0af120b8095fb4d5436a0619929"
+    },
+    {
+      "index": 61,
+      "name": "Weebzone Condensed",
+      "author": "weebzone",
+      "advertisedBadgeCount": 100,
+      "sourceUrl": "https://raw.githubusercontent.com/weebzone/nuvio-badges/main/packs/condensed.json",
+      "file": "refrences/weebzone-condensed.json",
+      "bytes": 98364,
+      "sha256": "de878952ccbaf32cdfde69b10dc2493b865f2a743fc09a8b63acb689a306c685"
+    },
+    {
+      "index": 62,
+      "name": "Thuan Nard Animated V2",
+      "author": "thuancoihg",
+      "advertisedBadgeCount": 27,
+      "sourceUrl": "https://raw.githubusercontent.com/thuancoihg/nuvio-animated-badges/main/ThuanNardAnimatedV2.json",
+      "file": "refrences/thuan-nard-animated-v2.json",
+      "bytes": 13803,
+      "sha256": "f82dad96acda2c18b8c88b2a6ba6b9cd533c4b1b99f783da7ab55407a0b4f61c"
+    },
+    {
+      "index": 63,
+      "name": "Master Clapperboard",
+      "author": "jayedanik",
+      "advertisedBadgeCount": 396,
+      "sourceUrl": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/clapperboard.json",
+      "file": "refrences/master-clapperboard.json",
+      "bytes": 187395,
+      "sha256": "90852952ef9923777d882b0d4786813f715e7e7a1bcf60b4e47831555ad03d5c"
+    },
+    {
+      "index": 64,
+      "name": "Weebzone Glass",
+      "author": "weebzone",
+      "advertisedBadgeCount": 100,
+      "sourceUrl": "https://raw.githubusercontent.com/weebzone/nuvio-badges/main/packs/glass.json",
+      "file": "refrences/weebzone-glass.json",
+      "bytes": 98164,
+      "sha256": "8c0ade23ff4fa391676b752cdb19b8be62366db44cb583104c6f3b97ece62899"
+    },
+    {
+      "index": 65,
+      "name": "Master Criterion Leather",
+      "author": "jayedanik",
+      "advertisedBadgeCount": 396,
+      "sourceUrl": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/criterion-leather.json",
+      "file": "refrences/master-criterion-leather.json",
+      "bytes": 189375,
+      "sha256": "dd453b8d36bf668d6557359a90fe7ccd90db78f2c03c33af382c059dfdf234a9"
+    },
+    {
+      "index": 66,
+      "name": "Weebzone Gold",
+      "author": "weebzone",
+      "advertisedBadgeCount": 100,
+      "sourceUrl": "https://raw.githubusercontent.com/weebzone/nuvio-badges/main/packs/gold.json",
+      "file": "refrences/weebzone-gold.json",
+      "bytes": 97664,
+      "sha256": "f4dddd951390a264deea6a2e4ed473f1910fb15e31e4cc13173d23f1b1916a6c"
+    },
+    {
+      "index": 67,
+      "name": "Master Enamel Pins",
+      "author": "jayedanik",
+      "advertisedBadgeCount": 396,
+      "sourceUrl": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/enamel-pins.json",
+      "file": "refrences/master-enamel-pins.json",
+      "bytes": 186999,
+      "sha256": "c20967eac0032072b080f9c91453a5e1151698a8c0e2428bba7f51760e0c334f"
+    },
+    {
+      "index": 68,
+      "name": "Weebzone Minimal",
+      "author": "weebzone",
+      "advertisedBadgeCount": 100,
+      "sourceUrl": "https://raw.githubusercontent.com/weebzone/nuvio-badges/main/packs/minimal.json",
+      "file": "refrences/weebzone-minimal.json",
+      "bytes": 96764,
+      "sha256": "9311f79fa808c0f03db4d36436e509867ddc0756b2a19ac340d58d48f80d8005"
+    },
+    {
+      "index": 69,
+      "name": "Master GMK Keycaps",
+      "author": "jayedanik",
+      "advertisedBadgeCount": 396,
+      "sourceUrl": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/gmk-keycaps.json",
+      "file": "refrences/master-gmk-keycaps.json",
+      "bytes": 186999,
+      "sha256": "c0b8e7bf7503b8c034462fa04974a81d59bc77fd88b2b56e16b769b3033aa0db"
+    },
+    {
+      "index": 70,
+      "name": "Master Liquid Glass",
+      "author": "jayedanik",
+      "advertisedBadgeCount": 396,
+      "sourceUrl": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/liquid-glass.json",
+      "file": "refrences/master-liquid-glass.json",
+      "bytes": 187637,
+      "sha256": "7fc61111cdd96182e2de1061841182fe223733e06afecf43637842f55fd32788"
+    },
+    {
+      "index": 71,
+      "name": "Master Neotokyo Tag",
+      "author": "jayedanik",
+      "advertisedBadgeCount": 396,
+      "sourceUrl": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/neotokyo-tag.json",
+      "file": "refrences/master-neotokyo-tag.json",
+      "bytes": 187395,
+      "sha256": "03aed3b816f2b767a3bfafd9d83dd652325758ede7cb5f82c898c9f2c2df5127"
+    },
+    {
+      "index": 72,
+      "name": "Weebzone Mono",
+      "author": "weebzone",
+      "advertisedBadgeCount": 100,
+      "sourceUrl": "https://raw.githubusercontent.com/weebzone/nuvio-badges/main/packs/mono.json",
+      "file": "refrences/weebzone-mono.json",
+      "bytes": 97364,
+      "sha256": "2713c2414d414efdbb2ce2602c6e8d190d2837ff5634d52bf28f60343e3f597c"
+    },
+    {
+      "index": 73,
+      "name": "Weebzone Neon",
+      "author": "weebzone",
+      "advertisedBadgeCount": 100,
+      "sourceUrl": "https://raw.githubusercontent.com/weebzone/nuvio-badges/main/packs/neon.json",
+      "file": "refrences/weebzone-neon.json",
+      "bytes": 97164,
+      "sha256": "3bc9e5e258c0aaf16894a841caa43dc03a13a80519402ffb47924911ac76b881"
+    },
+    {
+      "index": 74,
+      "name": "Weebzone Pastel",
+      "author": "weebzone",
+      "advertisedBadgeCount": 100,
+      "sourceUrl": "https://raw.githubusercontent.com/weebzone/nuvio-badges/main/packs/pastel.json",
+      "file": "refrences/weebzone-pastel.json",
+      "bytes": 97564,
+      "sha256": "e4639a9e384dc22a2a0dc4e00e444652a649a7fa528b3988a66e77dc3422b624"
+    },
+    {
+      "index": 75,
+      "name": "Master RGB Keycaps",
+      "author": "jayedanik",
+      "advertisedBadgeCount": 396,
+      "sourceUrl": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/rgb-keycaps.json",
+      "file": "refrences/master-rgb-keycaps.json",
+      "bytes": 186999,
+      "sha256": "ad5a49d544b0e6725f1b641dc118cae4fa15e86d6a7e9875f6082c05c7b6d17b"
+    },
+    {
+      "index": 76,
+      "name": "Master Streambridge",
+      "author": "jayedanik",
+      "advertisedBadgeCount": 396,
+      "sourceUrl": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/streambridge.json",
+      "file": "refrences/master-streambridge.json",
+      "bytes": 188187,
+      "sha256": "198407fd09d6a7f2954642ae1f5aa17fa95e2d464de1d74dd70f8d5c4fd51ca5"
+    },
+    {
+      "index": 77,
+      "name": "Master Studio Markers",
+      "author": "jayedanik",
+      "advertisedBadgeCount": 396,
+      "sourceUrl": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/studio-markers.json",
+      "file": "refrences/master-studio-markers.json",
+      "bytes": 188187,
+      "sha256": "198407fd09d6a7f2954642ae1f5aa17fa95e2d464de1d74dd70f8d5c4fd51ca5"
+    },
+    {
+      "index": 78,
+      "name": "Master VHS Tape",
+      "author": "jayedanik",
+      "advertisedBadgeCount": 396,
+      "sourceUrl": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/vhs-tape.json",
+      "file": "refrences/master-vhs-tape.json",
+      "bytes": 185811,
+      "sha256": "4e8efaa02c413fbc93f177301eaeee9518dbc9f39551da031ab53c2cd59256ac"
+    },
+    {
+      "index": 79,
+      "name": "Master Washi Tape",
+      "author": "jayedanik",
+      "advertisedBadgeCount": 396,
+      "sourceUrl": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/washi-tape.json",
+      "file": "refrences/master-washi-tape.json",
+      "bytes": 186905,
+      "sha256": "ba8b7fbf360a7b58cb6790766d9b5187512cd373c7638aca52255dd6e65f2763"
+    },
+    {
+      "index": 80,
+      "name": "Weebzone Retro",
+      "author": "weebzone",
+      "advertisedBadgeCount": 100,
+      "sourceUrl": "https://raw.githubusercontent.com/weebzone/nuvio-badges/main/packs/retro.json",
+      "file": "refrences/weebzone-retro.json",
+      "bytes": 97764,
+      "sha256": "6e41885237dca667daad9fd66d1ea9f4d03ba00856c64bfe0e5de69b184148f2"
+    },
+    {
+      "index": 81,
+      "name": "Weebzone Solid",
+      "author": "weebzone",
+      "advertisedBadgeCount": 100,
+      "sourceUrl": "https://raw.githubusercontent.com/weebzone/nuvio-badges/main/packs/solid.json",
+      "file": "refrences/weebzone-solid.json",
+      "bytes": 96564,
+      "sha256": "dc25e8c76b726b681667e66da2a2ab3ab5fefec9d51e48bc15c88ea861d35420"
+    },
+    {
+      "index": 82,
+      "name": "Master Badges",
+      "author": "jayedanik",
+      "advertisedBadgeCount": 396,
+      "sourceUrl": "https://raw.githubusercontent.com/jayedanik/nuvio-master-badge-system/main/badges.json",
+      "file": "refrences/master-badges.json",
+      "bytes": 179475,
+      "sha256": "d8bb35d82931106ecd2f782d64036025453f910d587127926272f50b8189ef2a"
+    },
+    {
+      "index": 83,
+      "name": "EDGEL00P Neon Cinema",
+      "author": "EDGEL00P",
+      "advertisedBadgeCount": 362,
+      "sourceUrl": "https://raw.githubusercontent.com/EDGEL00P/nuvio-badges/main/badges.json",
+      "file": "refrences/edgel00p-neon-cinema.json",
+      "bytes": 514034,
+      "sha256": "57e68f2585be318164ab6ba0bc7dd5f60338659dd1818e7904ca40c56e1f6e36"
+    },
+    {
+      "index": 84,
+      "name": "kendiglisa Comprehensive Badges",
+      "author": "kendiglisa",
+      "advertisedBadgeCount": 253,
+      "sourceUrl": "https://raw.githubusercontent.com/kendiglisa/nuvio-comprehensive-badges/main/badges.json",
+      "file": "refrences/kendiglisa-comprehensive-badges.json",
+      "bytes": 130112,
+      "sha256": "51271fde6d5a62cd880cc727f6d174031ea5e14b393f5b38d8076d20bca5501b"
+    },
+    {
+      "index": 85,
+      "name": "GOAT4Real Badges",
+      "author": "GOAT4Real",
+      "advertisedBadgeCount": 187,
+      "sourceUrl": "https://raw.githubusercontent.com/GOAT4Real/NuvioBadges/main/NuvioBadges.json",
+      "file": "refrences/goat4real-badges.json",
+      "bytes": 91762,
+      "sha256": "31d06f80228810412b16dcd6f10f5fe7f586cf1f3c2ee945a2f28bf636cdf401"
+    },
+    {
+      "index": 86,
+      "name": "Shamil Badges",
+      "author": "aliabdoxd14",
+      "advertisedBadgeCount": 169,
+      "sourceUrl": "https://raw.githubusercontent.com/aliabdoxd14/shamil-badges/main/badges.json",
+      "file": "refrences/shamil-badges.json",
+      "bytes": 81933,
+      "sha256": "2748cc949e97ec41e7f3bd219964a25d950c998ddf0dd3c308d8ed48b93e039f"
+    },
+    {
+      "index": 87,
+      "name": "Shamil Badges SVG",
+      "author": "aliabdoxd14",
+      "advertisedBadgeCount": 169,
+      "sourceUrl": "https://raw.githubusercontent.com/aliabdoxd14/shamil-badges/main/badges-svg.json",
+      "file": "refrences/shamil-badges-svg.json",
+      "bytes": 81933,
+      "sha256": "c9b1950b7e31ff2de0c17d9d414de453d1a7e5fbf06ae4177f8259eefa95a93c"
+    },
+    {
+      "index": 88,
+      "name": "Bringer's simple badges",
+      "author": "BringerOfRainX1",
+      "advertisedBadgeCount": 159,
+      "sourceUrl": "https://gist.githubusercontent.com/BringerOfRainX1/91203014c5d32c1ca7d5b51870a19786/raw/Badges%2520json",
+      "file": "refrences/bringers-simple-badges.json",
+      "bytes": 136421,
+      "sha256": "41ac2396c80bb6b917048f417df270e9746b0e41c8a7c58d24754b140b2395f7"
+    },
+    {
+      "index": 89,
+      "name": "suyashratnaparkhi Badges",
+      "author": "suyashratnaparkhi",
+      "advertisedBadgeCount": 91,
+      "sourceUrl": "https://raw.githubusercontent.com/suyashratnaparkhi/NuvioBadges/main/badges.json",
+      "file": "refrences/suyashratnaparkhi-badges.json",
+      "bytes": 41963,
+      "sha256": "e511d897c6927cae79704aafbc1b7263bf721953c81c151b13b0bd4d86bcd7d1"
+    },
+    {
+      "index": 90,
+      "name": "Nosvasedis's Badges",
+      "author": "nosvasedis",
+      "advertisedBadgeCount": 84,
+      "sourceUrl": "https://gist.githubusercontent.com/nosvasedis/7abd79424bb8981b511838524c52f097/raw/76c519d05f6518f0ed186ba802847c625ba730fa/nosvasedis-badges-nuvio",
+      "file": "refrences/nosvasediss-badges.json",
+      "bytes": 349141,
+      "sha256": "00a438dc95d665d933c1a51723070ad14d593dec502efd1103af7f45c215c177"
+    },
+    {
+      "index": 91,
+      "name": "cyrusir Badges",
+      "author": "cyrusir",
+      "advertisedBadgeCount": 70,
+      "sourceUrl": "https://raw.githubusercontent.com/cyrusir/nuvio-badges/main/nuvio-badges.json",
+      "file": "refrences/cyrusir-badges.json",
+      "bytes": 46640,
+      "sha256": "4b5d79d6e089c9a0360055e397543d09831bef6f97f01e946ed0340b3d583ceb"
+    },
+    {
+      "index": 92,
+      "name": "hxreborn Streaming Badges",
+      "author": "hxreborn",
+      "advertisedBadgeCount": 58,
+      "sourceUrl": "https://raw.githubusercontent.com/hxreborn/nuvio-streaming-badges/main/badges-all.json",
+      "file": "refrences/hxreborn-streaming-badges.json",
+      "bytes": 24816,
+      "sha256": "af40a5765d451de1dfac03d4d0a139da0e608695abca2365dc2ead6b37ca310e"
+    },
+    {
+      "index": 93,
+      "name": "Savant Filled",
+      "author": "savantguarded",
+      "advertisedBadgeCount": 49,
+      "sourceUrl": "https://raw.githubusercontent.com/savantguarded/savantguarded-nuvio-badges/main/public/badges-filled.json",
+      "file": "refrences/savant-filled.json",
+      "bytes": 24472,
+      "sha256": "60584fd3f61ce664b4dc3306db2e2fec4c6c010b4e47d3c0938da0ffd4841916"
+    },
+    {
+      "index": 94,
+      "name": "Savant Gold",
+      "author": "savantguarded",
+      "advertisedBadgeCount": 49,
+      "sourceUrl": "https://raw.githubusercontent.com/savantguarded/savantguarded-nuvio-badges/main/public/badges-nuvio-official-gold.json",
+      "file": "refrences/savant-gold.json",
+      "bytes": 24859,
+      "sha256": "41dca7bd1f957cbbca3dd424272752fff369ab3970a6eeabbbdfedc0b2b48283"
+    },
+    {
+      "index": 95,
+      "name": "Savant Neon",
+      "author": "savantguarded",
+      "advertisedBadgeCount": 49,
+      "sourceUrl": "https://raw.githubusercontent.com/savantguarded/savantguarded-nuvio-badges/main/public/badges-nuvio-official-neon.json",
+      "file": "refrences/savant-neon.json",
+      "bytes": 24859,
+      "sha256": "55415cfb8b3684e84ab14844cd18444f70a4238458d5fb2486d6dddb1585c1e4"
+    },
+    {
+      "index": 96,
+      "name": "Savant Stealth",
+      "author": "savantguarded",
+      "advertisedBadgeCount": 49,
+      "sourceUrl": "https://raw.githubusercontent.com/savantguarded/savantguarded-nuvio-badges/main/public/badges-nuvio-official-stealth.json",
+      "file": "refrences/savant-stealth.json",
+      "bytes": 25006,
+      "sha256": "daa68c4e766fdc8c22e58700a3b52b4d66ab6ebd4d7bb77ee1700c3d17cfebaa"
+    },
+    {
+      "index": 97,
+      "name": "jsaxon2 Elite + Audio",
+      "author": "jsaxon2",
+      "advertisedBadgeCount": 48,
+      "sourceUrl": "https://raw.githubusercontent.com/jsaxon2/nuvio-badges/main/badges.json",
+      "file": "refrences/jsaxon2-elite-audio.json",
+      "bytes": 22414,
+      "sha256": "6b54db09a7d84b918e1d4205450c05b3075d4917ec9fe88cd922618322bac1df"
+    },
+    {
+      "index": 98,
+      "name": "Tea Badges",
+      "author": "Tbagzhy",
+      "advertisedBadgeCount": 41,
+      "sourceUrl": "https://raw.githubusercontent.com/Tbagzhy/tea-badges-nuvio/main/badges.json",
+      "file": "refrences/tea-badges.json",
+      "bytes": 18968,
+      "sha256": "f19133e8743482c7546c33addd0f84364c5f3036d95455b72a04286a6230517d"
+    },
+    {
+      "index": 99,
+      "name": "saurabhak11 Single-line Badges",
+      "author": "saurabhak11",
+      "advertisedBadgeCount": 38,
+      "sourceUrl": "https://raw.githubusercontent.com/saurabhak11/nuvio-badges/main/badges.json",
+      "file": "refrences/saurabhak11-single-line-badges.json",
+      "bytes": 16556,
+      "sha256": "152099df13deee03b109d5615a579db2cde0a2e909f87a267bad5ef54d89d64f"
+    },
+    {
+      "index": 100,
+      "name": "mindgam3s Minimalistic",
+      "author": "mindgam3s",
+      "advertisedBadgeCount": 34,
+      "sourceUrl": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/minimalistic.json",
+      "file": "refrences/mindgam3s-minimalistic.json",
+      "bytes": 20150,
+      "sha256": "ac0a05ff6d69a6a3cbfa993c35c5d69ba1a172e54b9a5ad2b9a1d83c693c8f96"
+    },
+    {
+      "index": 101,
+      "name": "RayW1986's Badges",
+      "author": "RayW1986",
+      "advertisedBadgeCount": 29,
+      "sourceUrl": "https://raw.githubusercontent.com/RayW1986/ntv-assets/main/badges/badges.json",
+      "file": "refrences/rayw1986s-badges.json",
+      "bytes": 13221,
+      "sha256": "870e0f630e199fafba3e01eac7d24fc7c46d87ebbfc223148a3b7c014beca36d"
+    }
+  ]
+}

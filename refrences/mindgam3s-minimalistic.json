@@ -1,0 +1,503 @@
+{
+    "groups": [
+    {
+      "color": "#4ECDC4",
+      "id": "666f647d-0042-1337-0000-000100000000",
+      "isExpanded": true,
+      "name": "Special"
+    },
+    {
+      "color": "#4ECDC4",
+      "id": "666f647d-0042-1337-0000-000010000000",
+      "isExpanded": true,
+      "name": "Resolution"
+    },
+    {
+      "color": "#FF6B6B",
+      "id": "666f647d-0042-1337-0000-000001000000",
+      "isExpanded": true,
+      "name": "Visual"
+    },
+    {
+      "color": "#45B7D1",
+      "id": "666f647d-0042-1337-0000-000000100000",
+      "isExpanded": true,
+      "name": "Audio"
+    },
+    {
+      "color": "#C792EA",
+      "id": "666f647d-0042-1337-0000-000000000100",
+      "isExpanded": true,
+      "name": "Streaming Platform Tags"
+    },
+    {
+      "color": "#FFD700",
+      "id": "666f647d-0042-1337-0000-000000010000",
+      "isExpanded": false,
+      "name": "Audio Channels"
+    }
+  ],
+  
+  "filters": [
+    {
+      "borderColor": "#BBDEFB",
+      "groupId": "666f647d-0042-1337-0000-000100000000",
+      "id": "black-and-white",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/special-tags/black-and-white.png",
+      "isEnabled": true,
+      "name": "BLACK & WHITE",
+      "pattern": "(?i)(?<![\\s\\S])(?=[\\s\\S]*?(?:(?:(?<![A-Za-z0-9])(?:authentic[-_. ]?(?:bw|black[-_. ]?(?:and|&)[-_. ]?white)|bw|b\\s*[&＆]\\s*w|black[-_. ]?(?:and|&)[-_. ]?white)(?![A-Za-z0-9]))))(?![\\s\\S]*(?:(?:(?<![A-Za-z0-9])(?:true[-_. ]?hue(?:[-_. ]?(?:full[-_. ]?)?color)?|colorized|full[-_. ]?color)(?![A-Za-z0-9]))))",
+      "tagColor": "#000000",
+      "tagStyle": "bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter"
+    },
+    {
+      "borderColor": "#BBDEFB",
+      "groupId": "666f647d-0042-1337-0000-000100000000",
+      "id": "true-hue-edition",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/special-tags/true-hue.png",
+      "isEnabled": true,
+      "name": "TRUE-HUE",
+      "pattern": "(?i)(?<![\\s\\S])(?=[\\s\\S]*?(?:(?:(?<![A-Za-z0-9])(?:true[-_. ]?hue(?:[-_. ]?(?:full[-_. ]?)?color)?|colorized|full[-_. ]?color)(?![A-Za-z0-9]))))(?![\\s\\S]*(?:(?:(?<![A-Za-z0-9])(?:authentic[-_. ]?(?:bw|black[-_. ]?(?:and|&)[-_. ]?white)|bw|b\\s*[&＆]\\s*w|black[-_. ]?(?:and|&)[-_. ]?white)(?![A-Za-z0-9]))))",
+      "tagColor": "#00000000",
+      "borderColor": "#FCCC12",
+      "textColor": "#FFFFFF",
+      "type": "filter"
+    },
+
+
+
+    {
+      "groupId": "666f647d-0042-1337-0000-000010000000",
+      "id": "29075787-3ab6-539d-aee4-2245d93f115a",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/white-tags/white_4k.png",
+      "isEnabled": true,
+      "name": "UHD",
+      "pattern": "(?i)^(?!.*\\b(?:1080p?|720p?|full[ ._-]?hd|fhd)\\b)(?=.*(?:\\b2160p?\\b|(?<![a-z0-9])4k(?![a-z0-9])|\\buhd\\b|\\bultra[ ._-]?hd\\b))",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    },
+    {
+      "groupId": "666f647d-0042-1337-0000-000010000000",
+      "id": "0b6cb68b-9b86-5b7b-9d90-37222bde6d14",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/white-tags/white_1080p.png",
+      "isEnabled": true,
+      "name": "Full-HD",
+      "pattern": "(?i)(?:\\b1080p?\\b|\\bfhd\\b|\\bfull[ ._-]?hd\\b)",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    },
+    {
+      "groupId": "666f647d-0042-1337-0000-000010000000",
+      "id": "0d33e380-b632-566f-a57f-89ab9137313e",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/white-tags/white_720p.png",
+      "isEnabled": true,
+      "name": "HD",
+      "pattern": "(?i)\\b720p?\\b",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    },
+
+
+
+    {
+      "id": "v-dv-hdr10p",
+      "name": "DV · HDR10+",
+      "groupId": "666f647d-0042-1337-0000-000001000000",
+      "isEnabled": false,
+      "pattern": "(?is)^(?=.*?(?:(?:(?<![a-z0-9])(?:dv|dovi|dolby[-_. ]?vision)(?![a-z0-9]))))(?=.*?(?:(?:(?<![a-z0-9])(?:hdr[-_. ]?10(?:[-_. ]?(?:\\+|p)|[-_. ]?plus))(?![a-z0-9]))))(?:(?=.*\\.(?:mkv|mp4|avi|m2ts|webm|mov|m4v)\\s+\\S)|(?=(?:.*(?:2160|1440|1080|720|576|480)[pi]?){2})|(?=.*[\\r\\n])|(?=^[a-f0-9]{40,64}\\s+\\S))",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/visual-tags/dolby-vision-hdr10-plus.png?rev=f07ea097e932",
+      "tagColor": "#000000",
+      "borderColor": "#2EFFFFFF",
+      "textColor": "#FFFFFF",
+      "tagStyle": "bordered",
+      "type": "filter"
+    },
+    {
+      "id": "v-dv-hdr10",
+      "name": "DV · HDR10",
+      "groupId": "666f647d-0042-1337-0000-000001000000",
+      "isEnabled": false,
+      "pattern": "(?is)^(?=.*?(?:(?:(?<![a-z0-9])(?:dv|dovi|dolby[-_. ]?vision)(?![a-z0-9]))))(?=.*?(?:(?:(?<![a-z0-9])(?:hdr[-_. ]?10(?![-_. ]?(?:\\+|p(?:lus)?|bit|hi)))(?![a-z0-9]))))(?:(?=.*\\.(?:mkv|mp4|avi|m2ts|webm|mov|m4v)\\s+\\S)|(?=(?:.*(?:2160|1440|1080|720|576|480)[pi]?){2})|(?=.*[\\r\\n])|(?=^[a-f0-9]{40,64}\\s+\\S))(?!.*(?:(?:(?:(?<![a-z0-9])(?:hdr[-_. ]?10(?:[-_. ]?(?:\\+|p)|[-_. ]?plus))(?![a-z0-9])))))",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/visual-tags/dolby-vision-hdr10.png?rev=fa26b5c86665",
+      "tagColor": "#000000",
+      "borderColor": "#2EFFFFFF",
+      "textColor": "#FFFFFF",
+      "tagStyle": "bordered",
+      "type": "filter"
+    },
+    {
+      "id": "v-dv-hdr",
+      "name": "DV · HDR",
+      "groupId": "666f647d-0042-1337-0000-000001000000",
+      "isEnabled": false,
+      "pattern": "(?is)^(?=.*?(?:(?:(?<![a-z0-9])(?:dv|dovi|dolby[-_. ]?vision)(?![a-z0-9]))))(?=.*?(?:(?:(?<![a-z0-9])(?:hdr(?![-_. ]?(?:10(?![-_. ]?bit)|\\+|p(?:lus)?)))(?![a-z0-9]))))(?:(?=.*\\.(?:mkv|mp4|avi|m2ts|webm|mov|m4v)\\s+\\S)|(?=(?:.*(?:2160|1440|1080|720|576|480)[pi]?){2})|(?=.*[\\r\\n])|(?=^[a-f0-9]{40,64}\\s+\\S))(?!.*(?:(?:(?:(?<![a-z0-9])(?:hdr[-_. ]?10(?:[-_. ]?(?:\\+|p)|[-_. ]?plus))(?![a-z0-9]))|(?:(?<![a-z0-9])(?:hdr[-_. ]?10(?![-_. ]?(?:\\+|p(?:lus)?|bit|hi)))(?![a-z0-9])))))",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/visual-tags/dolby-vision-hdr.png?rev=9dffa553dcde",
+      "tagColor": "#000000",
+      "borderColor": "#2EFFFFFF",
+      "textColor": "#FFFFFF",
+      "tagStyle": "bordered",
+      "type": "filter"
+    },
+
+
+ 
+    {
+      "groupId": "666f647d-0042-1337-0000-000001000000",
+      "id": "9be3e5a6-b81c-5659-b771-e2b111c2d496",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/white-tags/white_DV.png",
+      "isEnabled": true,
+      "name": "DV",
+      "pattern": "(?i)\\b(?:dv|dovi|dolby[ ._-]?vision|dv(hdr[ .\\-_]?(10)?[ .-_]?(p(lus)?|[+])?)?)\\b",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    },
+    {
+      "groupId": "666f647d-0042-1337-0000-000001000000",
+      "id": "1f393f30-df1f-547e-97a7-b6b81404d8b5",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/white-tags/white_HDR10Plus.png",
+      "isEnabled": true,
+      "name": "HDR10+",
+      "pattern": "(?i)\\b(dv)?hdr[ .-_]?10[ .-_]?(p(lus)?|[+])\\b",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    },
+    {
+      "groupId": "666f647d-0042-1337-0000-000001000000",
+      "id": "c2d8eca4-de97-53e4-b151-418c8b88607d",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/white-tags/white_HDR10.png",
+      "isEnabled": true,
+      "name": "HDR10",
+      "pattern": "(?i)\\b(dv)?hdr[ .-_]?10(?![ .-_]?(?:\\+|p(lus)?))\\b",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    },
+    {
+      "groupId": "666f647d-0042-1337-0000-000001000000",
+      "id": "81fcb635-5677-5e0b-85c9-77fd994d0091",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/white-tags/white_HDR.png",
+      "isEnabled": true,
+      "name": "HDR",
+      "pattern": "(?i)\\b(dv)?hdr(?![ .-_]?10)(?![ .\\-_]?(?:\\+|p(lus)?))\\b",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    },
+    {
+      "groupId": "666f647d-0042-1337-0000-000001000000",
+      "id": "9d1f158a-bb45-5758-b8da-b45c2759f803",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/white-tags/white_sdr.png",
+      "isEnabled": false,
+      "name": "SDR",
+      "pattern": "(?i)\\bSDR\\b",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    },
+    {
+      "groupId": "666f647d-0042-1337-0000-000000000004",
+      "id": "a542b0b8-8bec-567a-ac42-50e87ec3e11b",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/white-tags/white_imax.png",
+      "isEnabled": true,
+      "name": "IMAX",
+      "pattern": "(?i)\\bimax\\b",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    },
+
+
+
+    {
+      "groupId": "666f647d-0042-1337-0000-000000100000",
+      "id": "1e376aee-96c7-53cb-87e6-ea82d34afca0",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/audio-tags/dolby-atmos.png",
+      "isEnabled": true,
+      "name": "ATMOS",
+      "pattern": "(?i)\\batmos|ddpa\\d?\\b",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    },
+    {
+      "borderColor": "#2EFFFFFF",
+      "groupId": "666f647d-0042-1337-0000-000000100000",
+      "id": "6f4637af-d45c-5ef9-9a35-7adc61ab5a0e",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/audio-tags/dolby-truehd.png",
+      "isEnabled": true,
+      "name": "TRUEHD",
+      "pattern": "(?i)\\btrue[ .-_]?hd\\b",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter"
+    },
+    {
+      "groupId": "666f647d-0042-1337-0000-000000100000",
+      "id": "4309bea6-d424-51f4-8099-0deabacfc306",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/audio-tags/dts-x.png",
+      "isEnabled": true,
+      "name": "DTS-X",
+      "pattern": "(?i)\\bdts[ .-:_]?x\\b",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    },
+    {
+      "groupId": "666f647d-0042-1337-0000-000000100000",
+      "id": "85d60c3f-6e5c-5e06-996f-8232bb686109",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/audio-tags/dts-hd-ma.png",
+      "isEnabled": true,
+      "name": "DTS-HD MA",
+      "pattern": "(?i)\\bdts[ .-_]?hd[ .-_]?ma\\b",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    },
+    {
+      "groupId": "666f647d-0042-1337-0000-000000100000",
+      "id": "a47dc0b9-72ed-5bf9-bcba-5e92b602001c",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/audio-tags/dts-hd.png",
+      "isEnabled": true,
+      "name": "DTS-HD",
+      "pattern": "(?i)\\bdts[ .-_]?hd(?![ .-_]?ma)\\b",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    },
+    {
+      "groupId": "666f647d-0042-1337-0000-000000100000",
+      "id": "138d9480-c83e-5735-aa9b-a0190464fbd5",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/audio-tags/dolby-digital-plus.png",
+      "isEnabled": true,
+      "name": "DOLBY DIGITAL +",
+      "pattern": "(?i)\\b(d(olby)?[ .-_]?d(igital)?[ .-_]?((p(lus)?|\\+)a?)(?:[ .-_]?(2[ .-_]?0|5[ .-_]?1|7[ .-_]?1))?)|e[ .-_]?ac[ .-_]?3\\b",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    },
+    {
+      "groupId": "666f647d-0042-1337-0000-000000100000",
+      "id": "da8db73e-5b47-560e-a543-abf02335db5c",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/audio-tags/dts.png",
+      "isEnabled": true,
+      "name": "DTS",
+      "pattern": "(?i)\\bdts(?![ .\\-_]?(?:x(?=[\\s)\\]_.\\-,]|$)|hd[ ._-]?(?:ma)?|es))\\b",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    },
+    {
+      "groupId": "666f647d-0042-1337-0000-000000100000",
+      "id": "3476e4a0-0f7d-57f1-bd45-13bfa2db5e42",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/audio-tags/dolby-digital.png",
+      "isEnabled": true,
+      "name": "DOLBY DIGITAL",
+      "pattern": "(?i)\\b(d(olby)?[ .-_]?d(igital)?(?![ .-_]?((p(lus)?|\\+)a?))(?:[ .-_]?(5[ .-_]?1|7[ .-_]?1|2[ .-_]?0?))?)|(?<!e[ .-_])(?<!e)ac[ .-_]?3\\b",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    },
+
+
+
+    {
+      "id": "gs-peacock",
+      "name": "PEACOCK",
+      "groupId": "666f647d-0042-1337-0000-000000000100",
+      "isEnabled": true,
+      "pattern": "(?is)^(?=.*?(?:(?:(?<![a-z0-9])(?:peacock|pcok)(?![a-z0-9]))))",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/streaming-tags/peacock.png?rev=3a246330d6cd",
+      "tagColor": "#00000000",
+      "borderColor": "#FCCC12",
+      "textColor": "#FFFFFF",
+      "tagStyle": "bordered",
+      "type": "filter"
+    },
+    {
+      "id": "s-nflx",
+      "name": "NETFLIX",
+      "groupId": "666f647d-0042-1337-0000-000000000100",
+      "isEnabled": true,
+      "pattern": "(?is)^(?=.*?(?:(?:(?<![a-z0-9])(?:netflix|nflx|nf)(?![a-z0-9]))))",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/streaming-tags/netflix.png?rev=f9ff8350db66",
+      "tagColor": "#00000000",
+      "borderColor": "#E50914",
+      "textColor": "#FFFFFF",
+      "tagStyle": "bordered",
+      "type": "filter"
+    },
+    {
+      "id": "s-amzn",
+      "name": "PRIME VIDEO",
+      "groupId": "666f647d-0042-1337-0000-000000000100",
+      "isEnabled": true,
+      "pattern": "(?is)^(?=.*?(?:(?:(?<![a-z0-9])(?:amazon|amzn|prime[-_. ]?video)(?![a-z0-9]))))",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/streaming-tags/prime-video.png?rev=734e98d3cae7",
+      "tagColor": "#00000000",
+      "borderColor": "#00A8E1",
+      "textColor": "#FFFFFF",
+      "tagStyle": "bordered",
+      "type": "filter"
+    },
+    {
+      "id": "s-atvp",
+      "name": "APPLE TV+",
+      "groupId": "666f647d-0042-1337-0000-000000000100",
+      "isEnabled": true,
+      "pattern": "(?is)^(?=.*?(?:(?:(?<![a-z0-9])(?:apple[-_. ]?tv(?:\\+|plus)?|atvp)(?![a-z0-9]))))",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/streaming-tags/apple-tv-plus.png?rev=385cbbb6b82b",
+      "tagColor": "#00000000",
+      "borderColor": "#A2AAAD",
+      "textColor": "#FFFFFF",
+      "tagStyle": "bordered",
+      "type": "filter"
+    },
+    {
+      "id": "s-dsnp",
+      "name": "DISNEY+",
+      "groupId": "666f647d-0042-1337-0000-000000000100",
+      "isEnabled": true,
+      "pattern": "(?is)^(?=.*?(?:(?:(?<![a-z0-9])(?:disney(?:\\+|plus)?|dsnp)(?![a-z0-9]))))",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/streaming-tags/disney-plus.png?rev=31ef53ec24e7",
+      "tagColor": "#00000000",
+      "borderColor": "#0063E5",
+      "textColor": "#FFFFFF",
+      "tagStyle": "bordered",
+      "type": "filter"
+    },
+    {
+      "id": "s-hmax",
+      "name": "HBO MAX",
+      "groupId": "666f647d-0042-1337-0000-000000000100",
+      "isEnabled": true,
+      "pattern": "(?is)^(?=.*?(?:(?:(?<![a-z0-9])(?:hbo[-_. ]?max|hbomax|hmax)(?![a-z0-9]))))",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/streaming-tags/hbo-max.png?rev=9bfc00cc3550",
+      "tagColor": "#00000000",
+      "borderColor": "#A45CFF",
+      "textColor": "#FFFFFF",
+      "tagStyle": "bordered",
+      "type": "filter"
+    },
+    {
+      "id": "s-hulu",
+      "name": "HULU",
+      "groupId": "666f647d-0042-1337-0000-000000000100",
+      "isEnabled": true,
+      "pattern": "(?is)^(?=.*?(?:(?:(?<![a-z0-9])(?:hulu)(?![a-z0-9]))))",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/streaming-tags/hulu.png?rev=312e1f6e4a66",
+      "tagColor": "#00000000",
+      "borderColor": "#1CE783",
+      "textColor": "#FFFFFF",
+      "tagStyle": "bordered",
+      "type": "filter"
+    },
+    {
+      "id": "s-pamp",
+      "name": "PARAMOUNT+",
+      "groupId": "666f647d-0042-1337-0000-000000000100",
+      "isEnabled": true,
+      "pattern": "(?is)^(?=.*?(?:(?:(?<![a-z0-9])(?:paramount(?:\\+|plus)?|pmtp|pamp)(?![a-z0-9]))))",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/streaming-tags/paramount-plus.png?rev=d69428aff13c",
+      "tagColor": "#00000000",
+      "borderColor": "#0064FF",
+      "textColor": "#FFFFFF",
+      "tagStyle": "bordered",
+      "type": "filter"
+    },
+    {
+      "id": "s-croll",
+      "name": "CRUNCHYROLL",
+      "groupId": "666f647d-0042-1337-0000-000000000100",
+      "isEnabled": true,
+      "pattern": "(?is)^(?=.*?(?:(?:(?<![a-z0-9])(?:crunchyroll|croll)(?![a-z0-9]))))",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/streaming-tags/crunchyroll.png?rev=6fad3db24703",
+      "tagColor": "#00000000",
+      "borderColor": "#F47521",
+      "textColor": "#FFFFFF",
+      "tagStyle": "bordered",
+      "type": "filter"
+    },
+
+
+
+    {
+      "groupId": "666f647d-0042-1337-0000-000000010000",
+      "id": "343880da-882c-5dd8-8686-aee04111d735",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/white-tags/white_71.png",
+      "isEnabled": false,
+      "name": "7.1 CH",
+      "pattern": "(?i)(?=.*[^0-9][7-8][ .][0-1]\\b)(?!.*[^0-9]5[ .][0-1]\\b)(?!.*[^0-9]6[ .][0-1]\\b)(?!.*(?<!repac)[^0-9][1-4][ .][0-1]|\\\\b(Stereo|Mono)\\\\b)",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    },
+    {
+      "groupId": "666f647d-0042-1337-0000-000000010000",
+      "id": "59853061-bc8f-5545-b392-644c22267ef8",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/white-tags/white_61.png",
+      "isEnabled": false,
+      "name": "6.1 CH",
+      "pattern": "(?i)(?=.*[^0-9]6[ .][0-1]\\b)(?!.*[^0-9][7-8][ .][0-1]\\b)(?!.*[^0-9]5[ .][0-1]\\b)(?!.*(?<!repac)[^0-9][1-4][ .][0-1]\\b|\\\\b(Stereo|Mono)\\\\b)",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    },
+    {
+      "groupId": "666f647d-0042-1337-0000-000000010000",
+      "id": "e3ab9d1e-9064-53ca-b405-354e40f2455a",
+      "imageURL": "https://raw.githubusercontent.com/mindgam3s/Nuvio-Badges/main/white-tags/white_51.png",
+      "isEnabled": false,
+      "name": "5.1 CH",
+      "pattern": "(?i)(?=.*[^0-9]5[ .][0-1]\\b)(?!.*[^0-9]6[ .][0-1]\\b)(?!.*[^0-9][7-8][ .][0-1]\\b)(?!.*(?<!repac)[^0-9][1-4][ .][0-1]\\b|\\\\b(Stereo|Mono)\\\\b)",
+      "tagColor": "#22000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFF",
+      "type": "filter",
+      "borderColor": "#2EFFFFFF"
+    }
+  ]
+}
